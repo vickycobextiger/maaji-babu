@@ -8,3 +8,4 @@
 | 2026-12-17 | 4 · सैंटा को चिट्ठी | क्रिसमस / सैंटा | 17944403748402740 | https://www.youtube.com/watch?v=_TW3pl5CQUw |
 | 2026-12-18 | 5 · बाबू भालू | सर्दी / शीतलहर, गाजर का हलवा | 17918538276287547 | https://www.youtube.com/watch?v=ib6bT58LJrc |
 | 2026-12-19 | 6 · मिस्टर बीस्ट चैलेंज | MrBeast (YouTube India 2026 टॉप क्रिएटर) / चैलेंज वीडियो | 18108446582176252 | https://www.youtube.com/watch?v=ZKXFmndNLFM |
+| 2026-12-20 | 7 · बाबू का सिक्स सेवन | "67" मीम (Google India Year in Search 2026 टॉप मीम) / होमवर्क | 17918017797377896 | https://www.youtube.com/watch?v=8R1MEq1nIXM |
