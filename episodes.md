@@ -9,3 +9,4 @@
 | 2026-12-18 | 5 · बाबू भालू | सर्दी / शीतलहर, गाजर का हलवा | 17918538276287547 | https://www.youtube.com/watch?v=ib6bT58LJrc |
 | 2026-12-19 | 6 · मिस्टर बीस्ट चैलेंज | MrBeast (YouTube India 2026 टॉप क्रिएटर) / चैलेंज वीडियो | 18108446582176252 | https://www.youtube.com/watch?v=ZKXFmndNLFM |
 | 2026-12-20 | 7 · बाबू का सिक्स सेवन | "67" मीम (Google India Year in Search 2026 टॉप मीम) / होमवर्क | 17918017797377896 | https://www.youtube.com/watch?v=8R1MEq1nIXM |
+| 2026-12-21 | 8 · कोहरे वाली छुट्टी | कोहरे में "स्कूल बंद" वाले वायरल फ़ॉरवर्ड / सर्दी की छुट्टी | 18205081024381307 | https://www.youtube.com/watch?v=Hls41jmBh8I |
